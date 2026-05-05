@@ -1,2 +1,16 @@
-spawn: world,0,69,0,90,0
-min-height: 10
+settings:
+  bypass-permission: "sopabyssreturn.bypass"
+
+messages:
+  reload: "&aSopAbyssReturn reloaded."
+  destination-set: "&aAbyss destination updated for &e%world%&a."
+  player-only: "&cOnly players can use this command."
+  world-required: "&cUsage: /sopabyssreturn setdestination <world>"
+  world-not-configured: "&cWorld entry &e%world% &cis not configured."
+
+worlds:
+  world:
+    enabled: true
+    min-y: 10
+    destination: "world,0.5,69.0,0.5,90.0,0.0"
+    commands: []

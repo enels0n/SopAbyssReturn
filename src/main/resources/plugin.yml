@@ -1,7 +1,14 @@
 name: ${project.name}
-main: ${project.groupId}.${project.name}
+main: net.enelson.sopabyssreturn.SopAbyssReturn
 version: ${project.version}
 authors: [E_NeLsOn]
-api-version: 1.20
+api-version: "1.16"
+softdepend: [PlaceholderAPI]
 commands:
-   aabyssreturn:
+  sopabyssreturn:
+    permission: sopabyssreturn.admin
+permissions:
+  sopabyssreturn.admin:
+    default: op
+  sopabyssreturn.bypass:
+    default: false
